@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Farmer Detector</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Farmer Detector</h1>
+
+    <div class="uploader">
+      <input id="imageInput" type="file" accept="image/*">
+      <button id="detectBtn" disabled>Detect</button>
+    </div>
+
+    <div class="preview">
+      <img id="previewImg" alt="Preview" crossorigin="anonymous">
+    </div>
+
+    <div id="results" class="results"></div>
+    <footer class="notes">Model: runs locally in your browser using TensorFlow.js</footer>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.11.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.0/dist/mobilenet.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
